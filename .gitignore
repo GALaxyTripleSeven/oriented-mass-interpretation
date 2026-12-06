@@ -1,0 +1,23 @@
+# Lean 4 / Lake build artifacts
+.lake/
+build/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+
+# LaTeX temporary files (if any exist locally)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.xdv
