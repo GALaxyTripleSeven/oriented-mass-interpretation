@@ -15,12 +15,12 @@
 
 ### 主な内容
 
-1. **固有時空 $\mathcal{E}^4$ の幾何学:** 全周角 $\tau = 2\pi$ と有理化 Planck 単位系 $c = \hbar = \varepsilon_0 = 2\tau G = k_B = 1$ のもとで，すべての物理的実体の運動を3次元単位球面 $S^3$ 上の伝播ベクトルとして記述します。
-2. **反物質を包含する $(1+3)$ 次元固有 Lorentz 群:** 向き荷 $\varepsilon = \operatorname{sgn}(\cos \kappa)$ を保持した変換 $L(\kappa_L, \hat{\boldsymbol{v}}_L) \in SO(1,3)$ を構成し，反静止系極限 $\kappa_L = \tau/2$ で方向非依存の時空全反転 $-I_4$ へ帰着させます。
+1. **固有時空 $`\mathcal{E}^4`$ の幾何学:** 全周角 $`\tau = 2\pi`$ と有理化 Planck 単位系 $`c = \hbar = \varepsilon_0 = 2\tau G = k_B = 1`$ のもとで，すべての物理的実体の運動を3次元単位球面 $`S^3`$ 上の伝播ベクトルとして記述します。
+2. **反物質を包含する $`(1+3)`$ 次元固有 Lorentz 群:** 向き荷 $`\varepsilon = \mathrm{sgn}(\cos \kappa)`$ を保持した変換 $`L(\kappa_L, \hat{\boldsymbol{v}}_L) \in SO(1,3)`$ を構成し，反静止系極限 $`\kappa_L = \tau/2`$ で方向非依存の時空全反転 $`-I_4`$ へ帰着させます。
 3. **Gudermann 変換と等固有加速度運動:** 円角とラピディティの対応から光速障壁と反物質の正常な双曲線軌道を導出します。
-4. **最小作用の原理と正定値エネルギー:** 自由粒子作用 $S_{\mathrm{free}} = -\int m\,\mathrm{d}s$ における符号同時反転 $m\,\mathrm{d}s > 0$ から，正定値エネルギー $E = m\sec\kappa > 0$，多粒子系の線形変換則，および単一光子対消滅の禁止を証明します。
-5. **電磁気学と古典的 $CPT$ 対称性:** 有向電荷 $q = \varepsilon q_0$ により反物質の逆偏向と Maxwell 方程式の共変性を導き，反静止系変換 $-I_4$ が古典的 $CPT$ 変換として機能することを示します。
-6. **曲がった時空での重力結合:** 共変向き荷 $\varepsilon = \operatorname{sgn}(g_{\mu\nu} V^\mu u^\nu)$ を導入し，Hilbert 変分による正定値エネルギー密度 $T_{\mu\nu} V^\mu V^\nu > 0$ と測地線不変性から反重力の非存在を論証します。
+4. **最小作用の原理と正定値エネルギー:** 自由粒子作用 $`S_{\mathrm{free}} = -\int m \thinspace \mathrm{d}s`$ における符号同時反転 $`m \thinspace \mathrm{d}s > 0`$ から，正定値エネルギー $`E = m \sec \kappa > 0`$，多粒子系の線形変換則，および単一光子対消滅の禁止を証明します。
+5. **電磁気学と古典的 $`CPT`$ 対称性:** 有向電荷 $`q = \varepsilon q_0`$ により反物質の逆偏向と Maxwell 方程式の共変性を導き，反静止系変換 $`-I_4`$ が古典的 $`CPT`$ 変換として機能することを示します。
+6. **曲がった時空での重力結合:** 共変向き荷 $`\varepsilon = \mathrm{sgn}(g_{\mu\nu} V^\mu u^\nu)`$ を導入し，Hilbert 変分による正定値エネルギー密度 $`T_{\mu\nu} V^\mu V^\nu > 0`$ と測地線不変性から反重力の非存在を論証します。
 7. **有向保存荷と反応選択則:** すべての加法的保存荷へ共通の擬スカラー変換則を課し，同種対消滅の許容と異種消滅の禁止を導きます。
 
 ---
@@ -60,7 +60,7 @@ lake build
 This repository contains the paper PDF and Lean 4 formal verification code for the **Oriented Mass Interpretation**, an axiomatic geometric reformulation of classical relativistic mechanics incorporating antimatter.
 
 - **Mathematical equivalence:** The framework is mathematically isomorphic to standard special and general relativity in all physical observables. No negative energy, antigravity, or Bondi-type runaway motion arises.
-- **Core structure:** Under the circle constant $\tau = 2\pi$ and rationalized Planck units $c = \hbar = \varepsilon_0 = 2\tau G = k_B = 1$, all worldlines propagate at light speed on $S^3$ inside a 4D Euclidean proper spacetime $\mathcal{E}^4$. Coupling an orientation charge $\varepsilon = \operatorname{sgn}(\cos \kappa) \in \{+1, -1\}$ to mass $m = \varepsilon m_0$ and additive conserved charges $Q_I = \varepsilon Q_{I,0}$ yields positive-definite free action $m\,\mathrm{d}s > 0$, isotropic classical $CPT$ inversion $L(\tau/2, \hat{\boldsymbol{v}}_L) = -I_4 \in SO(1,3)$, covariant electromagnetism, positive gravitational source $T_{\mu\nu}V^\mu V^\nu > 0$ in curved spacetime, and annihilation selection rules.
+- **Core structure:** Under the circle constant $`\tau = 2\pi`$ and rationalized Planck units $`c = \hbar = \varepsilon_0 = 2\tau G = k_B = 1`$, all worldlines propagate at light speed on $`S^3`$ inside a 4D Euclidean proper spacetime $`\mathcal{E}^4`$. Coupling an orientation charge $`\varepsilon = \mathrm{sgn}(\cos \kappa) \in \lbrace +1, -1 \rbrace`$ to mass $`m = \varepsilon m_0`$ and additive conserved charges $`Q_I = \varepsilon Q_{I,0}`$ yields positive-definite free action $`m \thinspace \mathrm{d}s > 0`$, isotropic classical $`CPT`$ inversion $`L(\tau/2, \hat{\boldsymbol{v}}_L) = -I_4 \in SO(1,3)`$, covariant electromagnetism, positive gravitational source $`T_{\mu\nu} V^\mu V^\nu > 0`$ in curved spacetime, and annihilation selection rules.
 - **Paper:** [`paper/oriented-mass-interpretation.pdf`](paper/oriented-mass-interpretation.pdf) (written in Japanese).
 - **Formalization:** [`lean/OrientedMassInterpretation.lean`](lean/OrientedMassInterpretation.lean) verified without `sorry`.
 
